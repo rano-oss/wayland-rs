@@ -219,7 +219,7 @@
         Once an item has been mapped, a change to its preferred placement can
         still be requested and should be applied, but must not be followed
         by the compositor while the user is interacting with the affected item
-        surface (e.g. clicking &amp; dragging within the window, or resizing it).
+        surface (e.g. clicking and dragging within the window, or resizing it).
 
         After a call to this request, a 'position' event must be emitted with the
         item's new actual position, once the request has been applied. If the
